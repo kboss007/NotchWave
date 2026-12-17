@@ -8,6 +8,14 @@ NotchWave is a SwiftUI menu-bar visualizer for macOS 14.2 and later. The include
 
 The controls use native Liquid Glass when built with the macOS 26 SDK or newer and run on macOS 26 or later. The palettes, spectrum, and stereo preview are also available with standard controls on older supported releases.
 
+## New: notch playback controls
+
+Hover over a physical MacBook notch to see album artwork, the song and artist, and previous/play-pause/next controls for Music or Spotify. Allow Automation access when macOS asks. The card works even with audio capture stopped and only refreshes playback information while open.
+
+![NotchWave playback card with album art and previous, pause, and next controls](docs/images/notch-playback.png)
+
+The card is disabled on recognized Dynamic Island Macs and displays without a physical notch, and stays hidden when an existing island overlay is detected. Your Dynamic Island keeps its existing playback UI. A **Notch playback controls** switch appears on supported notch displays. Browser players are not supported by the playback card.
+
 ## Visualizer gallery
 
 | Aurora | Pulse |
